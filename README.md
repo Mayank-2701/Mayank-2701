@@ -14,7 +14,9 @@ Generative AI engineer from Delhi, India. I build LLM systems that run in produc
 **Data & vector stores:** PGVector, Chroma
 **DevOps & cloud:** Docker, Kubernetes, AWS, GitHub Actions
 
-## Featured project
+## Featured projects
+
+**[TinyLlama + LoRA for Text-to-SQL](https://github.com/Mayank-2701/tinyllama-lora-text2sql)** — fine-tuned TinyLlama-1.1B-Chat with LoRA to turn natural-language questions into PostgreSQL queries, training only 0.57% of its parameters on a free T4 GPU.
 
 **[Brain Tumour MRI Classification](https://github.com/Mayank-2701/brain-tumor-mri-classification)** — EfficientNetB0 transfer learning that classifies MRI scans into four classes, with 98.2% accuracy on a held-out test set. Team research project at Manipal University Jaipur.
 
